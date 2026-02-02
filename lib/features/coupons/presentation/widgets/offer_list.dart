@@ -23,7 +23,7 @@ class OffersList extends ConsumerWidget {
             padding: EdgeInsets.only(bottom: 16.h, top: 8.h),
             child: ShimmerCard(),
           ),
-          childCount: 2, // Show 5 shimmer cards
+          childCount: 2,
         ),
       );
     }
@@ -87,7 +87,7 @@ class OffersList extends ConsumerWidget {
 
   void _onApplyPromo(WidgetRef ref, String promoCode) {
     final notifier = ref.read(couponsNotifierProvider.notifier);
-    // Apply promo with a sample booking amount of 1000
+
     notifier.applyPromoCode(promoCode: promoCode, bookingAmount: 1000.0);
   }
 }

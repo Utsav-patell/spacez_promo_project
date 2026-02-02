@@ -67,7 +67,6 @@ class PromoBottomBar extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.baseline,
                         textBaseline: TextBaseline.alphabetic,
                         children: [
-                          // Strikethrough Original Price
                           Text(
                             CurrencyFormatter.formatIndianCurrency(
                               summary.totalAmount,
@@ -83,7 +82,7 @@ class PromoBottomBar extends StatelessWidget {
                             ),
                           ),
                           SizedBox(width: 6.w),
-                          // Payable Price
+
                           Text(
                             CurrencyFormatter.formatIndianCurrency(
                               summary.payableAmount,
@@ -110,7 +109,7 @@ class PromoBottomBar extends StatelessWidget {
                         ],
                       ),
                       SizedBox(height: 4.h),
-                      // Date and Guests with Edit Icon
+
                       Row(
                         children: [
                           Text(
@@ -137,7 +136,6 @@ class PromoBottomBar extends StatelessWidget {
                   ),
                 ),
 
-                // Right: Reserve Button
                 SpacezPrimaryButton(
                   text: 'Reserve',
                   onTap: onReserve,

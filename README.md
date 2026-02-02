@@ -1,16 +1,39 @@
-# spacez_promo_project
+# SpaceZ Promo Project
 
-A new Flutter project.
+A Flutter application showcasing a modern coupon and promotional offers system with advanced UI/UX patterns and clean architecture.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+### Core Functionality
+- **Coupon Management**: Browse and apply promotional codes
+- **Category-based Offers**: Separate sections for General and Payment offers
+- **Real-time State Management**: Using Riverpod for reactive state handling
+- **Promo Code Application**: Apply codes with booking amount validation
 
-A few resources to get you started if this is your first Flutter project:
+### UI/UX Enhancements
+- **Shimmer Loading Effects**: Beautiful skeleton screens during data fetching
+- **Loading Dialog Boxes**: User-friendly feedback for async operations
+- **Custom Sliver Layouts**: Smooth scrolling with pinned headers
+- **Responsive Design**: Optimized for different screen sizes using ScreenUtil
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Architecture
+- **MVVM Pattern**: Clean separation of concerns
+- **Provider Pattern**: State management with Riverpod
+- **Feature-based Structure**: Organized codebase with clear module separation
+- **Repository Pattern**: Abstracted data layer for API interactions
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+
+### Main Offers Screen
+![Main Page](screenshots\promo_screen.jpg)
+*Displaying general promotional offers as given in figma*
+
+### Payment Offers Section
+![Toast Message](screenshots\toast_message.jpg)
+*Toast Message on applying coupon*
+
+### Shimmer Effect
+![Shimmer Effect](screenshots\shimmer_effect.jpg)
+*Shimmer effects on visiting screen*
+
+

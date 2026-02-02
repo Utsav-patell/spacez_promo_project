@@ -66,7 +66,6 @@ class CouponsNotifier extends StateNotifier<CouponsState> {
         bookingAmount: bookingAmount,
       );
 
-      // Find the applied promo from available offers
       final appliedPromo = state.availableOffers?.firstWhere(
         (promo) => promo.code.toLowerCase() == promoCode.toLowerCase(),
       );
