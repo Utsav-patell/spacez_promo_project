@@ -24,16 +24,19 @@ A Flutter application showcasing a modern coupon and promotional offers system w
 
 ## Screenshots
 
+## Screenshots
+
 ### Main Offers Screen
-![Main Page](screenshots/promo_screen.jpg)
+<img src="screenshots/promo_screen.jpg" alt="Main Page" width="250" height="500">
+
 *Displaying general promotional offers as given in figma*
 
-### Payment Offers Section
-![Toast Message](screenshots/toast_message.jpg)
+### Payment Offers Section  
+<img src="screenshots/toast_message.jpg" alt="Toast Message" width="250" height="500">
+
 *Toast Message on applying coupon*
 
 ### Shimmer Effect
-![Shimmer Effect](screenshots/shimmer_effect.jpg)
+<img src="screenshots/shimmer_effect.jpg" alt="Shimmer Effect" width="250" height="500">
+
 *Shimmer effects on visiting screen*
-
-
